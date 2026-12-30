@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "the-walking-dead-the-ones-who-live-e01-years-el-3b95b66b",
+      "source_hash": "3b95b66b4da3b455cdfadc1e79912af0ff6dd9e363cb736c7d193f2db3934b05",
+      "target_lang": "el",
+      "target_lang_name": "Greek",
+      "source_lang": "en",
+      "title": "The Walking Dead: The Ones Who Live",
+      "episode_info": "E01 - Years",
+      "platform": "primevideo",
+      "media_id": "amzn1.dv.gti.3d48b1f3-c5bc-405e-9a17-d7f39c909340",
+      "page_url": "https://www.primevideo.com/detail/0K3X6ONFSYIYR718V5S4QU0AAP",
+      "cue_count": 1130,
+      "vtt_path": "translations/the-walking-dead-the-ones-who-live/e01-years.el.3b95b66b.vtt",
+      "srt_path": "translations/the-walking-dead-the-ones-who-live/e01-years.el.3b95b66b.srt",
+      "translator": "agy",
+      "created_at": "2026-12-26T21:25:03Z",
+      "updated_at": "2026-12-26T21:25:03Z"
+    },
+    {
+      "id": "the-walking-dead-the-ones-who-live-e02-gone-el-aebc2637",
+      "source_hash": "aebc26376f137428ecb8dd8928a5868e39940101d7d03f91326ea3af194f4059",
+      "target_lang": "el",
+      "target_lang_name": "Greek",
+      "source_lang": "en",
+      "title": "The Walking Dead: The Ones Who Live",
+      "episode_info": "E02 - Gone",
+      "platform": "primevideo",
+      "media_id": "amzn1.dv.gti.11194481-88e9-4d97-8598-399d260d4f85",
+      "page_url": "https://www.primevideo.com/detail/0K3X6ONFSYIYR718V5S4QU0AAP",
+      "cue_count": 908,
+      "vtt_path": "translations/the-walking-dead-the-ones-who-live/e02-gone.el.aebc2637.vtt",
+      "srt_path": "translations/the-walking-dead-the-ones-who-live/e02-gone.el.aebc2637.srt",
+      "translator": "agy",
+      "created_at": "2026-12-26T21:30:45Z",
+      "updated_at": "2026-12-26T21:30:45Z"
+    }
+  ]
+}
